@@ -1,0 +1,122 @@
+{
+  "timestamp": "2026-02-14T17:55:01.092674+00:00",
+  "api_base": "https://api.execution.market",
+  "fee_model": "credit_card",
+  "bounty_usd": 0.1,
+  "fee_usd": 0.013,
+  "worker_net_usd": 0.087,
+  "total_cost_usd": 0.1,
+  "worker_wallet": "0x52E05C8e45a32eeE169639F6d2cA40f8887b5A15",
+  "treasury_wallet": "0xae07ceb6b395bc685a776a0b4c489e8d9ce9a6ad",
+  "phases": {
+    "health_config": {
+      "name": "health_config",
+      "description": "Health & Config Verification",
+      "status": "PASS",
+      "elapsed_s": 0.93,
+      "health_status": "healthy",
+      "supported_networks": [
+        "arbitrum",
+        "avalanche",
+        "base",
+        "celo",
+        "ethereum",
+        "monad",
+        "optimism",
+        "polygon"
+      ],
+      "preferred_network": "base",
+      "min_bounty_usd": 0.01,
+      "em_agent_id": 2106,
+      "erc8004_network": "base",
+      "erc8004_available": true,
+      "erc8004_network_count": 18
+    },
+    "task_creation": {
+      "name": "task_creation",
+      "description": "Task Creation (Balance Check)",
+      "status": "PASS",
+      "elapsed_s": 91.33,
+      "task_id": "7b4c0175-9ba6-4c93-84e9-36bebe0ec25a",
+      "task_status": "published",
+      "escrow_at_creation": false,
+      "fee_model": "credit_card"
+    },
+    "worker_registration": {
+      "name": "worker_registration",
+      "description": "Worker Registration & Identity",
+      "status": "PASS",
+      "elapsed_s": 7.14,
+      "executor_id": "803dfbf1-7b91-4a41-8d31-518f4fa2fcd4",
+      "erc8004_agent_id": null,
+      "erc8004_tx": null
+    },
+    "task_lifecycle": {
+      "name": "task_lifecycle",
+      "description": "Task Lifecycle (Apply -> Assign+Escrow -> Submit)",
+      "status": "PASS",
+      "elapsed_s": 6.26,
+      "application_id": "e1532699-935b-474d-b502-07369ef9d5b9",
+      "submission_id": "2a68a56e-e5e7-4412-ba9f-7882afec8d90",
+      "escrow_tx": "0xba6f704383a176fcb2c2d7e52755c41bdaec1cf626564288637e87875051078a",
+      "escrow_verified": true,
+      "escrow_mode": "direct_release",
+      "fee_model": "credit_card"
+    },
+    "payment": {
+      "name": "payment",
+      "description": "Approval & Payment Settlement",
+      "status": "PASS",
+      "elapsed_s": 27.59,
+      "payment_mode": "fase2",
+      "escrow_release_tx": "0xa86bdcf8b05a6ebcbf1d2f6b9cfe0777ad66f908f92610bb57099e42ad37f5e6",
+      "payment_tx": "0xa86bdcf8b05a6ebcbf1d2f6b9cfe0777ad66f908f92610bb57099e42ad37f5e6",
+      "fee_tx": null,
+      "fee_distribute_tx": null,
+      "worker_net_usdc": 0.087,
+      "platform_fee_usdc": 0.013000000000000012,
+      "gross_amount_usdc": 0.1,
+      "approve_time_s": 27.27,
+      "tx_verifications": {
+        "escrow_lock": true,
+        "escrow_release": true
+      },
+      "all_txs_verified": true,
+      "fee_model": "credit_card"
+    },
+    "reputation": {
+      "name": "reputation",
+      "description": "Bidirectional Reputation",
+      "status": "PASS",
+      "elapsed_s": 8.3,
+      "agent_rates_worker_tx": "fe74cf95c5d7817a1e677b96a2eb384366df6026717f705348051905729ef12b",
+      "worker_rates_agent_tx": "18468ee223fa6bc5db24e72a3626228358875ee6d94fd04e33e3cd763c537887",
+      "agent_rates_worker_success": true,
+      "worker_rates_agent_success": true
+    },
+    "verification": {
+      "name": "verification",
+      "description": "Final Verification",
+      "status": "PASS",
+      "elapsed_s": 0.28,
+      "em_reputation_score": 77.0,
+      "em_reputation_count": 12,
+      "feedback_available": true,
+      "total_txs": 4,
+      "all_tx_hashes": [
+        "0xba6f704383a176fcb2c2d7e52755c41bdaec1cf626564288637e87875051078a",
+        "0xa86bdcf8b05a6ebcbf1d2f6b9cfe0777ad66f908f92610bb57099e42ad37f5e6",
+        "fe74cf95c5d7817a1e677b96a2eb384366df6026717f705348051905729ef12b",
+        "18468ee223fa6bc5db24e72a3626228358875ee6d94fd04e33e3cd763c537887"
+      ]
+    }
+  },
+  "overall": "PASS",
+  "tx_hashes": [
+    "0xba6f704383a176fcb2c2d7e52755c41bdaec1cf626564288637e87875051078a",
+    "0xa86bdcf8b05a6ebcbf1d2f6b9cfe0777ad66f908f92610bb57099e42ad37f5e6",
+    "fe74cf95c5d7817a1e677b96a2eb384366df6026717f705348051905729ef12b",
+    "18468ee223fa6bc5db24e72a3626228358875ee6d94fd04e33e3cd763c537887"
+  ],
+  "total_elapsed_s": 152.87
+}
